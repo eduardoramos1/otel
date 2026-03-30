@@ -1,0 +1,19 @@
+body {
+  background:
+    radial-gradient(circle at top left, rgba(13, 110, 253, 0.18), transparent 35%),
+    linear-gradient(135deg, #f8f9fa, #e9f2ff);
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08);
+}
+
+.priority-pill {
+  min-width: 76px;
+}
